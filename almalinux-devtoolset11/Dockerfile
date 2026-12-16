@@ -24,4 +24,6 @@ ENV PATH=/opt/rh/gcc-toolset-11/root/usr/bin:$PATH
 ENV NO_UPDATE_NOTIFIER=true
 ENV npm_config_update_notifier=false
 
+ENV LDFLAGS=-Wl,-z,relro,-z,now
+
 WORKDIR /app
